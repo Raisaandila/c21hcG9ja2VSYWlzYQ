@@ -12,47 +12,51 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Raisa =====
-[1]Raisa       |16:50:01 | 01-12-2026| login OK @raisaandila | score=3850 rank=1930
-[1]Raisa       |16:50:01 | 01-12-2026| serverTime=2026-12-01T16:50:01.000Z local=2026-12-01T16:50:01.304Z
+[1]Raisa       |17:23:43 | 02-12-2026| login OK @raisaandila | score=3920 rank=1547
+[1]Raisa       |17:23:43 | 02-12-2026| serverTime=2026-12-02T17:23:43.000Z local=2026-12-02T17:23:43.619Z
 --> [1]Raisa menjalankan: Claim Daily
-[1]Raisa       |16:50:03 | 01-12-2026| daily: OK +10 poin score=3860
---> [1]Raisa menjalankan: Auto All Tasks (7 pending)
-[1]Raisa       |16:50:05 | 01-12-2026| [1/7] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/raisaandila/status/2127806865693761491
-[1]Raisa       |16:50:05 | 01-12-2026| delay 10s...
-[1]Raisa       |16:50:18 | 01-12-2026| [2/7] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/raisaandila/status/2127807077781976005
-[1]Raisa       |16:50:18 | 01-12-2026| delay 10s...
-[1]Raisa       |16:50:29 | 01-12-2026| [3/7] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/raisaandila/status/2127806930852580375
-[1]Raisa       |16:50:29 | 01-12-2026| delay 10s...
-[1]Raisa       |16:50:41 | 01-12-2026| [4/7] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/raisaandila/status/2127807140114185995
-[1]Raisa       |16:50:41 | 01-12-2026| delay 10s...
-[1]Raisa       |16:50:53 | 01-12-2026| [5/7] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/raisaandila/status/2127807332703719334
-[1]Raisa       |16:50:53 | 01-12-2026| delay 10s...
-[1]Raisa       |16:51:05 | 01-12-2026| [6/7] 8ce4ff00 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/raisaandila/status/2127807151645108089
-[1]Raisa       |16:51:05 | 01-12-2026| delay 10s...
-[1]Raisa       |16:51:17 | 01-12-2026| [7/7] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/raisaandila/status/2127807420475865695
-[1]Raisa       |16:51:17 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Raisa       |16:51:18 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/raisaandila/status/2127807393366742544
+[1]Raisa       |17:23:45 | 02-12-2026| daily: OK +10 poin score=3930
+--> [1]Raisa menjalankan: Auto All Tasks (9 pending)
+[1]Raisa       |17:23:46 | 02-12-2026| [1/9] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/raisaandila/status/2128177933157973722
+[1]Raisa       |17:23:46 | 02-12-2026| delay 10s...
+[1]Raisa       |17:23:58 | 02-12-2026| [2/9] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/raisaandila/status/2128177947586266178
+[1]Raisa       |17:23:58 | 02-12-2026| delay 10s...
+[1]Raisa       |17:24:10 | 02-12-2026| [3/9] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/raisaandila/status/2128178114835794093
+[1]Raisa       |17:24:10 | 02-12-2026| delay 10s...
+[1]Raisa       |17:24:21 | 02-12-2026| [4/9] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/raisaandila/status/2128177928340328387
+[1]Raisa       |17:24:21 | 02-12-2026| delay 10s...
+[1]Raisa       |17:24:33 | 02-12-2026| [5/9] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/raisaandila/status/2128177976980243804
+[1]Raisa       |17:24:33 | 02-12-2026| delay 10s...
+[1]Raisa       |17:24:44 | 02-12-2026| [6/9] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/raisaandila/status/2128178054698812154
+[1]Raisa       |17:24:44 | 02-12-2026| delay 10s...
+[1]Raisa       |17:24:56 | 02-12-2026| [7/9] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/raisaandila/status/2128178330071448988
+[1]Raisa       |17:24:56 | 02-12-2026| delay 10s...
+[1]Raisa       |17:25:07 | 02-12-2026| [8/9] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/raisaandila/status/2128178398892054794
+[1]Raisa       |17:25:07 | 02-12-2026| delay 10s...
+[1]Raisa       |17:25:19 | 02-12-2026| [9/9] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/raisaandila/status/2128178124091583725
+[1]Raisa       |17:25:19 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Raisa       |17:25:20 | 02-12-2026| [1/1] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128106778470854 | proof=https://x.com/raisaandila/status/2128178349628479767
 --> [1]Raisa menjalankan: Watch Anime
-[1]Raisa       |16:51:18 | 01-12-2026| watch: semua video sudah completed
+[1]Raisa       |17:25:21 | 02-12-2026| watch: semua video sudah completed
 --> [1]Raisa menjalankan: Read Article
-[1]Raisa       |16:51:19 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Raisa       |16:51:19 | 01-12-2026| mint eligibility: {"userId":"1618330673902915585","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@raisaaandilaa","status":"submitted","revision":"60c51c51-a8b0-4337-bcaa-1400cf22
-[1]Raisa       |16:51:19 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Raisa       |17:25:21 | 02-12-2026| news: 35/35 artikel selesai dibaca
+[1]Raisa       |17:25:22 | 02-12-2026| mint eligibility: {"userId":"1618330673902915585","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@raisaaandilaa","status":"submitted","revision":"60c51c51-a8b0-4337-bcaa-1400cf22
+[1]Raisa       |17:25:22 | 02-12-2026| news: semua artikel sudah dibaca
 --> [1]Raisa menjalankan: Quiz Anime
 --> [1]Raisa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Raisa       |16:51:20 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Raisa       |16:51:20 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Raisa       |16:51:20 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Raisa       |16:51:20 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Raisa       |17:25:23 | 02-12-2026| music: kedua misi sudah tercapai, stop
+[1]Raisa       |17:25:24 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Raisa       |17:25:24 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Raisa       |17:25:24 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Raisa menjalankan: Claim Missions
-[1]Raisa       |16:51:21 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Raisa       |16:51:21 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Raisa       |16:51:21 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Raisa       |17:25:24 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Raisa       |17:25:24 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Raisa       |17:25:24 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Raisa menjalankan: Check Eligibility
 
 --- eligibility [1]Raisa ---
-  @raisaandila | score=3850 rank=1930
-  tasks    [##############------] 15/22
+  @raisaandila | score=3920 rank=1547
+  tasks    [###########---------] 10/19
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -63,17 +67,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Raisa menjalankan: Read Manga
-[1]Raisa       |16:51:22 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Raisa       |17:25:33 | 02-12-2026| manga: 0/13 chapter belum completed
 --> [1]Raisa menjalankan: Get Gift
-[1]Raisa       |16:51:24 | 01-12-2026| gift: 3/12 belum diterima
-[1]Raisa       |16:51:24 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Raisa       |16:51:27 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Raisa       |16:51:29 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Raisa       |17:25:35 | 02-12-2026| gift: 3/12 belum diterima
+[1]Raisa       |17:25:35 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Raisa       |17:25:38 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Raisa       |17:25:40 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Raisa menjalankan: Setup Profile
-[1]Raisa       |16:51:32 | 01-12-2026| profile: bio="https://x.com/raisaandila" fav=oshi rewardAt=1791681741
-[1]Raisa       |16:51:32 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Raisa       |17:25:43 | 02-12-2026| profile: bio="https://x.com/raisaandila" fav=oshi rewardAt=1791681741
+[1]Raisa       |17:25:43 | 02-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Raisa menjalankan: Bind Wallet
-[1]Raisa       |16:51:32 | 01-12-2026| wallet: sudah terikat 6hDxuULx6d... (solana)
+[1]Raisa       |17:25:43 | 02-12-2026| wallet: sudah terikat 6hDxuULx6d... (solana)
 
 == RINGKASAN ==
-- Raisa: daily=claimed | tasks OK 7/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Raisa: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
